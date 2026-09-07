@@ -1,0 +1,37 @@
+{
+  "characterization": "experimental, unaudited Solidity integration sketches",
+  "checked_at_utc": "2026-09-07T17:01:19.924Z",
+  "clean_compile": {
+    "status": "PASS",
+    "solidity_files": 8,
+    "compiler_warnings": 0
+  },
+  "python_tests": {
+    "passed": 19,
+    "total": 19,
+    "status": "PASS"
+  },
+  "evm_tests": {
+    "passed": 13,
+    "total": 13,
+    "status": "PASS"
+  },
+  "sepolia_scenarios": {
+    "passed": 23,
+    "total": 23,
+    "status": "PASS"
+  },
+  "npm_audit_known_vulnerabilities": 0,
+  "beanstalk_replay": {
+    "isolated_runs": 2,
+    "files_each": 11,
+    "byte_identical": true,
+    "final_route": "SECURITY",
+    "evidence_directories_unchanged": true
+  },
+  "storage_verification": {
+    "routes_checked": 18,
+    "matched": 18,
+    "status": "PASS"
+  }
+}

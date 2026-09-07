@@ -1,0 +1,90 @@
+[
+  {
+    "route": "FAST",
+    "representative_experiment": "FAST",
+    "approval_tx": 1,
+    "route_tx": 1,
+    "completion_tx": 0,
+    "execution_tx": 1,
+    "total_state_changing_transactions": 3,
+    "actors_or_authorities_required": 2,
+    "elapsed_seconds": 108,
+    "canonical_lifecycle_gas": 355867,
+    "tx_hashes": [
+      "0x0ba1047936731e85e7a38ca33877baec727529ea2e7b5cfad5a05b2d4b9d9b82",
+      "0x1dc86a7b82cd8d371755039556f0465bbbc2136f91b4cd7c2074bbd4c4bb2870",
+      "0x10984763d911a21d82b17e15954d0dff95408c49574aa70c0d2e36e4a999b8d2"
+    ]
+  },
+  {
+    "route": "STANDARD",
+    "representative_experiment": "STANDARD_R2",
+    "approval_tx": 1,
+    "route_tx": 1,
+    "completion_tx": 0,
+    "execution_tx": 1,
+    "total_state_changing_transactions": 3,
+    "actors_or_authorities_required": 2,
+    "elapsed_seconds": 72,
+    "canonical_lifecycle_gas": 356443,
+    "tx_hashes": [
+      "0xc9c550f453f4274de3a16e37893f805d05946e8cba8eab584d30c9289c68f2a4",
+      "0x70a974012dd74f670f54141ff8d6d982af72fa82a6caa593a82a6f6b09af9801",
+      "0x0fc0c58b65ef7997856dfe29b88b952ed603acca1e275d954aa15f9f60533853"
+    ]
+  },
+  {
+    "route": "TREASURY",
+    "representative_experiment": "TREASURY_R1",
+    "approval_tx": 1,
+    "route_tx": 1,
+    "completion_tx": 1,
+    "execution_tx": 1,
+    "total_state_changing_transactions": 4,
+    "actors_or_authorities_required": 3,
+    "elapsed_seconds": 84,
+    "canonical_lifecycle_gas": 462882,
+    "tx_hashes": [
+      "0xe96e9be0e912e3e1e87cbd7f8d51373458d32967cf0ef03ece4131f248957203",
+      "0x5ec36da3d0cd28b729ad02dfb069e380d3aa30f5147d3108954bc691bb29e91b",
+      "0x9331266835b7a372c5f8c4dcf3b1dc43907768dab1e96d77598d006053b530e2",
+      "0xf3591a0e76e85a179bff2bb02cbfc8cb8acc399bb6e97a179694b353927e74bd"
+    ]
+  },
+  {
+    "route": "SECURITY",
+    "representative_experiment": "SECURITY_R1",
+    "approval_tx": 1,
+    "route_tx": 1,
+    "completion_tx": 1,
+    "execution_tx": 1,
+    "total_state_changing_transactions": 4,
+    "actors_or_authorities_required": 3,
+    "elapsed_seconds": 72,
+    "canonical_lifecycle_gas": 467840,
+    "tx_hashes": [
+      "0x275a4ecd30e4f04874aab4c501b9cab28d7e4afac7029395741c79adcb91e7fd",
+      "0x9f4470293fb9d801b15dc6640009744689b29b182f90cee781abc0e167cbafa2",
+      "0xa809ba523c1257e67af268a753fdfddc1e853746efef347a34a6ac0bd5fb0893",
+      "0x6c705306527cff4691265a2b63f08d27b021c8dd4900e756b0a6bc1db8b6f9ca"
+    ]
+  },
+  {
+    "route": "CONSTITUTIONAL",
+    "representative_experiment": "CONSTITUTIONAL",
+    "approval_tx": 1,
+    "route_tx": 1,
+    "completion_tx": 1,
+    "execution_tx": 1,
+    "total_state_changing_transactions": 4,
+    "actors_or_authorities_required": 3,
+    "elapsed_seconds": 72,
+    "canonical_lifecycle_gas": 469403,
+    "tx_hashes": [
+      "0x284b843989da7b049c42a384affac182d03d0dc8a3f42e6919f930e3ff7c94f5",
+      "0x374be49e38f4c9448f9a706f75ebc709bc1c6a8f6f32d2c4c6e7f1b1e7789272",
+      "0x17024cb300ceea048e3f9fa32611820e55d6556c8ce112816e63956bf4bb6764",
+      "0xe254809d0c7afcdb2b7ba9a553802cf96fdafad33e86c51ee839b0bde47ff7ae"
+    ]
+  }
+]

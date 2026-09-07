@@ -1,0 +1,109 @@
+{
+  "characterization": "experimental, unaudited Solidity integration sketches",
+  "utc_start_time": "2026-09-07T08:20:40.839Z",
+  "git": {
+    "present": false,
+    "commit": null,
+    "status": "NOT_A_GIT_REPOSITORY",
+    "uncommitted_diff_sha256": null
+  },
+  "contract_source_sha256": {
+    "SieveVoting.sol": "826a48d43f56544bce751b2b6150f38774833d4d9c4d7a1024f646868f67ba79",
+    "zodiac/SieveVotingZodiacModule.sol": "dbe89e8a7de78f1e91cfcca9a70475f4bf7205aebae9692eacbf6e25054ca725",
+    "experiments/sepolia/MockGovernor.sol": "1fd3cacd5d6687f42ab317a797340cddb233aca190a2354ec638e2c6cd53a7ac",
+    "experiments/sepolia/TestTarget.sol": "16c3d8b7053a66f04f61c62e11166ecc0392eb8caf7211e2d70d7f9eba78e4aa",
+    "experiments/sepolia/MatchedBaselineModule.sol": "571ccd22b41ecd8938c1395bf4ea887e0f2e2f72adeef1f67296bd30a6c069ca",
+    "node_modules/@safe-global/safe-contracts/contracts/Safe.sol": "efd3301ed5c6bf522fb3a7a43be4a27341e65dff6d1fee04f8567f304a67e365",
+    "node_modules/@safe-global/safe-contracts/contracts/proxies/SafeProxyFactory.sol": "0bf51e2baa3945a0e975d602d85aec63f49513e4c4a159e1c538d0a5f0808889",
+    "contracts/core/SieveVoting.sol": "826a48d43f56544bce751b2b6150f38774833d4d9c4d7a1024f646868f67ba79",
+    "experiments/sepolia/AllUnknownSieveVotingHarness.sol": "c4a040f9195b4ece6e7b9dbcbea0946aaabb5940cfab4edb9b5c9b302ef35ec9"
+  },
+  "build": {
+    "build_info_file": "solc-0_8_24-abc4a2b770cf36eb852a3a3521a6533f2ed871f8.json",
+    "build_info_sha256": "679e576a7763c442702c44d3f1738bb64db54263c1ccc39fe8796bc1e2e1123f",
+    "solidity_compiler": "0.8.24+commit.e11b9ed9",
+    "optimizer_enabled": true,
+    "optimizer_runs": 200,
+    "evm_version": "paris",
+    "hardhat_version": "3.15.0",
+    "foundry_version": null,
+    "node_version": "v24.18.1",
+    "npm_version": "11.16.0",
+    "dependency_versions": {
+      "@gnosis-guild/zodiac-core": "4.3.0",
+      "@nomicfoundation/hardhat-ethers": "4.0.15",
+      "@nomicfoundation/hardhat-ethers-chai-matchers": "3.0.11",
+      "@nomicfoundation/hardhat-mocha": "3.0.21",
+      "@nomicfoundation/hardhat-network-helpers": "3.0.11",
+      "@safe-global/safe-contracts": "1.4.1-2",
+      "chai": "6.2.2",
+      "ethers": "6.17.0",
+      "hardhat": "3.15.0",
+      "mocha": "11.7.5"
+    },
+    "zodiac_dependency": {
+      "package": "@gnosis-guild/zodiac-core",
+      "requested": "4.3.0",
+      "resolved": "4.3.0",
+      "integrity": "sha512-ZDhJopoC6v/4RL5/WNHK9l/fy4jEdltoVWftIAshDurI4B8PdsDxwvOmeDDuU7oX8xmxhaUcQUVpVmB0SWycpw=="
+    },
+    "safe_dependency": {
+      "package": "@safe-global/safe-contracts",
+      "requested": "1.4.1-2",
+      "resolved": "1.4.1-2",
+      "integrity": "sha512-UFiqZOamt1lDbyQ16lpzBE8mDdzfnQ3OBftll1erLlwIrdfmhePicQqfLquvyXA8AlqPWQ3ktz1DzpC9UcN+JQ=="
+    },
+    "npm_audit_known_vulnerabilities": 0
+  },
+  "chain": {
+    "name": "Ethereum Sepolia",
+    "chain_id": 11155111,
+    "deployer_public_address": "0x2b0EFC6a240EAd4a6FB5a210BF381E7a63c9A7bD",
+    "rpc_provider_hostname": "ethereum-sepolia-rpc.publicnode.com"
+  },
+  "source_tree": {
+    "algorithm": "sha256(path NUL sha256(file) LF, lexicographic paths)",
+    "excluded": [
+      "node_modules",
+      "artifacts",
+      "cache",
+      ".hardhat-artifacts",
+      ".hardhat-cache",
+      ".secrets",
+      ".git",
+      "outputs",
+      ".env.sepolia"
+    ],
+    "file_count": 98,
+    "checksum": "eab8c8bbd6dcf0e26d8c1cf584882e46d012a52313f10e74a9afe6aa5b24cf6c"
+  },
+  "testnet_configuration": {
+    "TESTNET_ONLY_CONFIGURATION": true
+  },
+  "secrets_stored_in_manifest": false,
+  "post_experiment": {
+    "completed_utc": "2026-09-07T16:35:19.184Z",
+    "public_history_transaction_count": 185,
+    "journal_transaction_count": 177,
+    "recovered_unjournaled_count": 8,
+    "independent_rpc_refetch_pass": true,
+    "deployment_code_verification_pass": true,
+    "harness_files_sha256": {
+      "scripts/sepolia-common.js": "4ac75a817c924753f7703211c059690e92fb6d116544dc1755f4e0673ee3c96f",
+      "scripts/sepolia-deploy.js": "c3f20b6772732aa60f5e9066d0659550317320474a7a7dd086bc781a20cc16c2",
+      "scripts/sepolia-run.js": "4d522fab01941e159a7c0ede4ecb4cae8922499b2647d7b2143d1e46d3f32886",
+      "scripts/sepolia-final-supplement.js": "283b998254cf8a38240d724867ac8545fcd5b3a5d12f920839f0927bce5bedbb",
+      "scripts/sepolia-final-postprocess.js": "40a5b4caed52456ed3961a4aa1a8f798aff282529331840c5eda9fd6b40917fa",
+      "scripts/rebuild-state-from-events.js": "7cc558ddb67a7acf59541b6dff8048e0970e65c64952cf3d8470ed0c85d1bf38",
+      "scripts/verify-sepolia-final-storage.js": "0d940447dfb454e6ec9bb8456c7d643341043b94f517bbc6843470e0dfd5f32c",
+      "scripts/generate-final-docs.js": "dff9629f62767de68aed3fc3ed12b709f35d0beab861b87aca7f0b787beb61b8"
+    }
+  },
+  "freeze_verification": {
+    "checked_at_utc": "2026-09-07T17:01:19.926Z",
+    "all_predeployment_recorded_contract_hashes_unchanged": true,
+    "root_and_compiled_core_identical": true,
+    "deployed_bytecode_matches_independent_eth_getCode": true,
+    "note": "The TEST ONLY all-UNKNOWN harness and compiled core path are included explicitly; their omission from the initial manifest field list was corrected without altering deployed source."
+  }
+}

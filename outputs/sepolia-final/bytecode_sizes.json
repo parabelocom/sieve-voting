@@ -1,0 +1,42 @@
+[
+  {
+    "contract": "MockGovernor",
+    "creation_bytecode_bytes": 2191,
+    "runtime_bytecode_bytes": 2159
+  },
+  {
+    "contract": "TestTarget",
+    "creation_bytecode_bytes": 480,
+    "runtime_bytecode_bytes": 448
+  },
+  {
+    "contract": "SieveVoting",
+    "creation_bytecode_bytes": 13584,
+    "runtime_bytecode_bytes": 12650
+  },
+  {
+    "contract": "AllUnknownSieveVotingHarness",
+    "creation_bytecode_bytes": 10466,
+    "runtime_bytecode_bytes": 9611
+  },
+  {
+    "contract": "SieveVotingZodiacModule",
+    "creation_bytecode_bytes": 3745,
+    "runtime_bytecode_bytes": 2895
+  },
+  {
+    "contract": "MatchedBaselineModule",
+    "creation_bytecode_bytes": 2930,
+    "runtime_bytecode_bytes": 2320
+  },
+  {
+    "contract": "Safe",
+    "creation_bytecode_bytes": 12521,
+    "runtime_bytecode_bytes": 12484
+  },
+  {
+    "contract": "SafeProxyFactory",
+    "creation_bytecode_bytes": 2016,
+    "runtime_bytecode_bytes": 1984
+  }
+]

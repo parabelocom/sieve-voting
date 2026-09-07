@@ -1,0 +1,3 @@
+# State-transition reconstruction
+
+This reconstruction replays independently refetched Sepolia receipts and decoded logs in `(block, transactionIndex, logIndex)` order. It applies state-changing events only from receipts with `status=1`; status-0 transactions contribute observations but no state mutations. `EvidenceResolutionChanged` is retained even when emitted before `RouteAssigned`, trace arrays use insertion-ordered set union, and target A/B counters are tracked separately by emitting address. Current-state verification is performed separately in `storage_verification.json` using live `eth_call`.

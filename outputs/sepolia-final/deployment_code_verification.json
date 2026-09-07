@@ -1,0 +1,66 @@
+{
+  "checked_at_utc": "2026-09-07T16:35:19.169Z",
+  "all_nonempty": true,
+  "contracts": [
+    {
+      "name": "MockGovernor",
+      "address": "0x5384B3B01E776EAC144C566968368cb7452e46b4",
+      "code_nonempty": true,
+      "bytecode_hash": "0x6138f4aff36e873fcd14b1dcf34b98aa8533a506f0805188e3fa88a970ce92d4"
+    },
+    {
+      "name": "TestTarget",
+      "address": "0xf3dF3A3544A90EaCa35F93785c06b8489d5cDc65",
+      "code_nonempty": true,
+      "bytecode_hash": "0xd0d0f749959fb4e6a72ce99d14c6f0a7064147f00df59de62131c392bb85013e"
+    },
+    {
+      "name": "TestTargetB",
+      "address": "0xe8C360AC2FDccC63bb13a5E057b380aD15292231",
+      "code_nonempty": true,
+      "bytecode_hash": "0xd0d0f749959fb4e6a72ce99d14c6f0a7064147f00df59de62131c392bb85013e"
+    },
+    {
+      "name": "SieveVoting",
+      "address": "0xD867Ce1Cb44D188d6afc9383D78f5CBC96B723B1",
+      "code_nonempty": true,
+      "bytecode_hash": "0xa948d33e9b7b03005f3f09af1cd475dcf4c851570fe18811a7b4c323080cf26a"
+    },
+    {
+      "name": "Safe",
+      "address": "0xbF92a38a30FB021a2cD93a785EdF31E23A6351e7",
+      "code_nonempty": true,
+      "bytecode_hash": "0xcb0d007ea5184b995955d5a7f8c942f2ac7719291fa22a66b3bdbd9451b439ef"
+    },
+    {
+      "name": "SafeProxyFactory",
+      "address": "0x59Dbf6dC2617E3A07828651233617121BDa152C1",
+      "code_nonempty": true,
+      "bytecode_hash": "0xb598aba0856d57d58a46e5fcfd75687341a674f68fc0abdee2a6670892362f85"
+    },
+    {
+      "name": "SafeProxy",
+      "address": "0x19749c7A01b51624DAb0F17b5b07DDBfECE2210c",
+      "code_nonempty": true,
+      "bytecode_hash": "0xddfa81e5841d12c116de1aa33f63b33901f26e6cde7ef861b7e2680361394fb0"
+    },
+    {
+      "name": "SieveVotingZodiacModule",
+      "address": "0x82E896469DCBbcDef73F46ff1D232FC9a0b1aB07",
+      "code_nonempty": true,
+      "bytecode_hash": "0xbd5c9d08cd6eed0fb3ec5963c174660f311f28c51acf848eef18ef67b243a556"
+    },
+    {
+      "name": "MatchedBaselineModule",
+      "address": "0x35709A0B2399a182E0D4875642DDD2a61aBcFcD7",
+      "code_nonempty": true,
+      "bytecode_hash": "0x01f38ebaa00520a5229518e8e5574055e3afe35ae622dd2584923583c1a082c6"
+    },
+    {
+      "name": "AllUnknownSieveVotingHarness",
+      "address": "0xfF59c9e55706b5d1688B4b063e287aE231654D2F",
+      "code_nonempty": true,
+      "bytecode_hash": "0x5acf3b1126d30223f57004f65f9a22832899c7d5204cb55f6719d89162028d18"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "explorer_url": "https://sepolia.etherscan.io/tx/0xc590b4a668deb140c41953dd8d7a5e9f74e878534f8435682ddfa4a69410b276",
+  "rpc": {
+    "jsonrpc": "2.0",
+    "id": 14,
+    "result": {
+      "blockHash": "0xdb5f87c43135923b5409eacf4aeec845a1bfe5065e978d62a3ef19d721ac0b80",
+      "blockNumber": "0xb1cf83",
+      "from": "0x2b0efc6a240ead4a6fb5a210bf381e7a63c9a7bd",
+      "gas": "0x5208",
+      "gasPrice": "0x40bd0e22",
+      "maxFeePerGas": "0x79ff2378",
+      "maxPriorityFeePerGas": "0xf4240",
+      "hash": "0xc590b4a668deb140c41953dd8d7a5e9f74e878534f8435682ddfa4a69410b276",
+      "input": "0x",
+      "nonce": "0x16",
+      "to": "0xd5110b967b27fa8a5424e746bde8128b669e72d7",
+      "transactionIndex": "0x6e",
+      "value": "0xe35fa931a0000",
+      "type": "0x2",
+      "accessList": [],
+      "chainId": "0xaa36a7",
+      "v": "0x1",
+      "r": "0x3b7822f2212a524491b31ddd4f6c8106243efff7f4797a164556548d975481be",
+      "s": "0x2c4d247e707b6f49e93a5b58746053da47323eee0336ca1c877ebf3c142f7510",
+      "yParity": "0x1"
+    }
+  }
+}

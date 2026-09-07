@@ -1,0 +1,2020 @@
+[
+  {
+    "tx_hash": "0x717171b0046388a370ab0d95dc7f862d177c5c21008ac9b31d0d7d49aabb9a3c",
+    "block": 11652975,
+    "transaction_index": 83,
+    "log_index": 154,
+    "contract": "SafeProxyFactory",
+    "contract_address": "0x59dbf6dc2617e3a07828651233617121bda152c1",
+    "event": "ProxyCreation",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proxy": "0x19749c7A01b51624DAb0F17b5b07DDBfECE2210c",
+      "singleton": "0xbF92a38a30FB021a2cD93a785EdF31E23A6351e7"
+    }
+  },
+  {
+    "tx_hash": "0x3fbd36cfec860198c4243ae2256063f1910565a6ab9b12a5eb7233ab871a0299",
+    "block": 11652976,
+    "transaction_index": 82,
+    "log_index": 168,
+    "contract": "SieveVotingZodiacModule",
+    "contract_address": "0x82e896469dcbbcdef73f46ff1d232fc9a0b1ab07",
+    "event": "OwnershipTransferred",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "previousOwner": "0x0000000000000000000000000000000000000000",
+      "newOwner": "0x2b0EFC6a240EAd4a6FB5a210BF381E7a63c9A7bD"
+    }
+  },
+  {
+    "tx_hash": "0x28f7fdcc1833738de4ef29c2011822f51b1a19f285ac65901d55aaec0a1005c8",
+    "block": 11652978,
+    "transaction_index": 89,
+    "log_index": 110,
+    "contract": "MatchedBaselineModule",
+    "contract_address": "0x35709a0b2399a182e0d4875642ddd2a61abcfcd7",
+    "event": "OwnershipTransferred",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "previousOwner": "0x0000000000000000000000000000000000000000",
+      "newOwner": "0x2b0EFC6a240EAd4a6FB5a210BF381E7a63c9A7bD"
+    }
+  },
+  {
+    "tx_hash": "0xc4570d17d4bdecfa9e73f9c83412cd5f30a5f56d2f928dac9a3795a119260f34",
+    "block": 11652982,
+    "transaction_index": 96,
+    "log_index": 135,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ExecutionControllerChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldController": "0x0000000000000000000000000000000000000000",
+      "newController": "0x82E896469DCBbcDef73F46ff1D232FC9a0b1aB07"
+    }
+  },
+  {
+    "tx_hash": "0x3e22d6e323d13cf8d98a1fd47511a29c4642aab2ec0e0aa8f54d27f70bb45dd1",
+    "block": 11652983,
+    "transaction_index": 78,
+    "log_index": 156,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "30"
+    }
+  },
+  {
+    "tx_hash": "0x6ce18350e9f7d1bd541703cdb6106ade37b8a03f99c82a487135eb50bd14aa62",
+    "block": 11652985,
+    "transaction_index": 73,
+    "log_index": 185,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "30"
+    }
+  },
+  {
+    "tx_hash": "0xe48bd2ee91b28ea7971d0d8cd10da1023dc57a4245812f032228b774bd2d26c1",
+    "block": 11652986,
+    "transaction_index": 78,
+    "log_index": 138,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "30"
+    }
+  },
+  {
+    "tx_hash": "0x9440483532d001be10bc53d1c2dbf32308187d49916ebd50a07ba47888c2fed9",
+    "block": 11652987,
+    "transaction_index": 95,
+    "log_index": 188,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "30"
+    }
+  },
+  {
+    "tx_hash": "0x8a99030f59be764dfb967aebab29a37bd37060f084a68d99618428f2c6a22fbf",
+    "block": 11652987,
+    "transaction_index": 126,
+    "log_index": 271,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "30"
+    }
+  },
+  {
+    "tx_hash": "0x913dcb8403fff0ca284c4e8a069044e9320b538103a4eccb48e73f89ada32063",
+    "block": 11652988,
+    "transaction_index": 94,
+    "log_index": 117,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "CompletionAuthorityChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "3",
+    "decoded_fields": {
+      "severity": "3",
+      "authority": "0x0a30c0e4458Fa6177442df593f6AE3bafB5d39D9",
+      "required": "true"
+    }
+  },
+  {
+    "tx_hash": "0xbeed6f4f01652eac13b2cdc2c0a87471766d0e8148106a447729965b8016ee4f",
+    "block": 11652989,
+    "transaction_index": 109,
+    "log_index": 247,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "CompletionAuthorityChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "4",
+    "decoded_fields": {
+      "severity": "4",
+      "authority": "0x0a30c0e4458Fa6177442df593f6AE3bafB5d39D9",
+      "required": "true"
+    }
+  },
+  {
+    "tx_hash": "0x552c547688c48c4e411044b3b36fc87ca499f1aa5675b665c23684171053aa47",
+    "block": 11652991,
+    "transaction_index": 88,
+    "log_index": 201,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "CompletionAuthorityChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "5",
+    "decoded_fields": {
+      "severity": "5",
+      "authority": "0x0a30c0e4458Fa6177442df593f6AE3bafB5d39D9",
+      "required": "true"
+    }
+  },
+  {
+    "tx_hash": "0x666e6b83c11b47b367fcc57b46c8483ab3ac32ba4cc041f75a551a2898931c57",
+    "block": 11653019,
+    "transaction_index": 84,
+    "log_index": 208,
+    "contract": "AllUnknownSieveVotingHarness",
+    "contract_address": "0xff59c9e55706b5d1688b4b063e287ae231654d2f",
+    "event": "ExecutionControllerChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldController": "0x0000000000000000000000000000000000000000",
+      "newController": "0x2b0EFC6a240EAd4a6FB5a210BF381E7a63c9A7bD"
+    }
+  },
+  {
+    "tx_hash": "0x6893eb1bef35b3c0ddc16d78d3418106fb9be03ec8234dcf2ff801c2b20ee44e",
+    "block": 11654528,
+    "transaction_index": 69,
+    "log_index": 160,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "21001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x6893eb1bef35b3c0ddc16d78d3418106fb9be03ec8234dcf2ff801c2b20ee44e",
+    "block": 11654528,
+    "transaction_index": 69,
+    "log_index": 161,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "21001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xab9423b006eb859fdeeeca72832f9023145b607137d9b081b901f13df1541f7c",
+    "block": 11654529,
+    "transaction_index": 92,
+    "log_index": 201,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "21001",
+    "action_id": "0x85de6adcb20c08a4f1eaf21f272abb305230e63f51a21be093bb9fd3f517e5a9",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x85de6adcb20c08a4f1eaf21f272abb305230e63f51a21be093bb9fd3f517e5a9",
+      "proposalId": "21001",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0xc4f09b49d3a3d5624e4090f5feb733d924bab9361f5cdc1815c0c247668f70e3",
+    "block": 11654532,
+    "transaction_index": 21,
+    "log_index": 52,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x85de6adcb20c08a4f1eaf21f272abb305230e63f51a21be093bb9fd3f517e5a9",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x85de6adcb20c08a4f1eaf21f272abb305230e63f51a21be093bb9fd3f517e5a9",
+      "severity": "2"
+    }
+  },
+  {
+    "tx_hash": "0xc4f09b49d3a3d5624e4090f5feb733d924bab9361f5cdc1815c0c247668f70e3",
+    "block": 11654532,
+    "transaction_index": 21,
+    "log_index": 53,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "0",
+      "newValue": "1"
+    }
+  },
+  {
+    "tx_hash": "0xc9c550f453f4274de3a16e37893f805d05946e8cba8eab584d30c9289c68f2a4",
+    "block": 11654537,
+    "transaction_index": 59,
+    "log_index": 148,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "21002",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21002",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xc9c550f453f4274de3a16e37893f805d05946e8cba8eab584d30c9289c68f2a4",
+    "block": 11654537,
+    "transaction_index": 59,
+    "log_index": 149,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "21002",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21002",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x70a974012dd74f670f54141ff8d6d982af72fa82a6caa593a82a6f6b09af9801",
+    "block": 11654539,
+    "transaction_index": 65,
+    "log_index": 199,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "21002",
+    "action_id": "0xbf415ff767ee5598db3050695ae19e466d23113316e9ac897250b9d88240de5e",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0xbf415ff767ee5598db3050695ae19e466d23113316e9ac897250b9d88240de5e",
+      "proposalId": "21002",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x70fb47099c803cc7f8f379388759f9548ee2499f40938689ee1c82d046797f7a",
+    "block": 11654543,
+    "transaction_index": 96,
+    "log_index": 328,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "0"
+    }
+  },
+  {
+    "tx_hash": "0x0fc0c58b65ef7997856dfe29b88b952ed603acca1e275d954aa15f9f60533853",
+    "block": 11654543,
+    "transaction_index": 117,
+    "log_index": 365,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0xbf415ff767ee5598db3050695ae19e466d23113316e9ac897250b9d88240de5e",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0xbf415ff767ee5598db3050695ae19e466d23113316e9ac897250b9d88240de5e",
+      "severity": "2"
+    }
+  },
+  {
+    "tx_hash": "0x0fc0c58b65ef7997856dfe29b88b952ed603acca1e275d954aa15f9f60533853",
+    "block": 11654543,
+    "transaction_index": 117,
+    "log_index": 366,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "1",
+      "newValue": "2"
+    }
+  },
+  {
+    "tx_hash": "0x51e20e6592a8d382cd8aa62eec9812196cd89a469ef739a47192c9279bc442bf",
+    "block": 11654544,
+    "transaction_index": 76,
+    "log_index": 148,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "2"
+    }
+  },
+  {
+    "tx_hash": "0x9463a83d1f4c4184d25c9d1de5e6f9fe302c8eab10b6171e89581f13939b21e9",
+    "block": 11654545,
+    "transaction_index": 77,
+    "log_index": 93,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "2"
+    }
+  },
+  {
+    "tx_hash": "0xe94bc5b74ee5c34354de5e6a9f3055790ecaede653040a85c890c7a1faafd70e",
+    "block": 11654546,
+    "transaction_index": 55,
+    "log_index": 166,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ParamChanged",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "parameter": "requiredDelay",
+      "newValue": "2"
+    }
+  },
+  {
+    "tx_hash": "0x06ff532215f09103aeab9214cdad39ffc2273c932c7f1063f73e5c31a88a0e94",
+    "block": 11654552,
+    "transaction_index": 67,
+    "log_index": 271,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "21003",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21003",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x06ff532215f09103aeab9214cdad39ffc2273c932c7f1063f73e5c31a88a0e94",
+    "block": 11654552,
+    "transaction_index": 67,
+    "log_index": 272,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "21003",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21003",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xd93073c55ed77e0883e9b337b86a97fd7d1fb683ad9ccb01b607288852c255de",
+    "block": 11654553,
+    "transaction_index": 42,
+    "log_index": 90,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "21003",
+    "action_id": "0x45886145affe123004782aec251a085c884f0b1ba58e9edf08fd079aa2dd6655",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x45886145affe123004782aec251a085c884f0b1ba58e9edf08fd079aa2dd6655",
+      "proposalId": "21003",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x8f0be7fe79e3d303b9bac9e5bda1f5ca2c94a76a4ddda5d265e393c676321619",
+    "block": 11654554,
+    "transaction_index": 80,
+    "log_index": 286,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x45886145affe123004782aec251a085c884f0b1ba58e9edf08fd079aa2dd6655",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x45886145affe123004782aec251a085c884f0b1ba58e9edf08fd079aa2dd6655",
+      "severity": "2"
+    }
+  },
+  {
+    "tx_hash": "0x8f0be7fe79e3d303b9bac9e5bda1f5ca2c94a76a4ddda5d265e393c676321619",
+    "block": 11654554,
+    "transaction_index": 80,
+    "log_index": 287,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "2",
+      "newValue": "3"
+    }
+  },
+  {
+    "tx_hash": "0x348ae62257b8a7055afc4f697156081d9bbbc344b2b3709407088dec641a606a",
+    "block": 11654559,
+    "transaction_index": 82,
+    "log_index": 475,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "21004",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21004",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x348ae62257b8a7055afc4f697156081d9bbbc344b2b3709407088dec641a606a",
+    "block": 11654559,
+    "transaction_index": 82,
+    "log_index": 476,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "21004",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21004",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xf83cdeba3b6b03b83bfd2035287bd3b19a06d125672d549e484060a8b56e5c17",
+    "block": 11654560,
+    "transaction_index": 86,
+    "log_index": 229,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "21004",
+    "action_id": "0x9ac2d677b4d3b47c1883882e7e4ecab9e50d95d76cff61423ade24471757a8a4",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x9ac2d677b4d3b47c1883882e7e4ecab9e50d95d76cff61423ade24471757a8a4",
+      "proposalId": "21004",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x2063452b96f5aeba1c54057a345ec0fa70491ab8402af2d02dfefbd135c98a6e",
+    "block": 11654562,
+    "transaction_index": 73,
+    "log_index": 168,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x9ac2d677b4d3b47c1883882e7e4ecab9e50d95d76cff61423ade24471757a8a4",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x9ac2d677b4d3b47c1883882e7e4ecab9e50d95d76cff61423ade24471757a8a4",
+      "severity": "2"
+    }
+  },
+  {
+    "tx_hash": "0x2063452b96f5aeba1c54057a345ec0fa70491ab8402af2d02dfefbd135c98a6e",
+    "block": 11654562,
+    "transaction_index": 73,
+    "log_index": 169,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "3",
+      "newValue": "4"
+    }
+  },
+  {
+    "tx_hash": "0x21e5d9c83077ac5ea997f4a5add6d169d4f03ce343de279a5062244a56ee4abc",
+    "block": 11654566,
+    "transaction_index": 43,
+    "log_index": 121,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "21004",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21004",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x21e5d9c83077ac5ea997f4a5add6d169d4f03ce343de279a5062244a56ee4abc",
+    "block": 11654566,
+    "transaction_index": 43,
+    "log_index": 122,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "21004",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21004",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x0ba1047936731e85e7a38ca33877baec727529ea2e7b5cfad5a05b2d4b9d9b82",
+    "block": 11654571,
+    "transaction_index": 109,
+    "log_index": 254,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "21100",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21100",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x0ba1047936731e85e7a38ca33877baec727529ea2e7b5cfad5a05b2d4b9d9b82",
+    "block": 11654571,
+    "transaction_index": 109,
+    "log_index": 255,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "21100",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21100",
+      "actionHash": "0x5a734fb85d3cfff2588b743d2839f643a4a7aa317f35d87aec024809b308eae0",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x1dc86a7b82cd8d371755039556f0465bbbc2136f91b4cd7c2074bbd4c4bb2870",
+    "block": 11654573,
+    "transaction_index": 80,
+    "log_index": 143,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "21100",
+    "action_id": "0xafc7290c5217562266bcf28c06823e992d2aa1b1d5e84be8b1ea83f81cc59139",
+    "severity": "1",
+    "decoded_fields": {
+      "actionId": "0xafc7290c5217562266bcf28c06823e992d2aa1b1d5e84be8b1ea83f81cc59139",
+      "proposalId": "21100",
+      "severity": "1",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x3e6adb2b0c283ffa224b55f38872ed2210590f5db5d18e086b8cff6a95cee2e0",
+    "block": 11654576,
+    "transaction_index": 56,
+    "log_index": 118,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "21100",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21100",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x3e6adb2b0c283ffa224b55f38872ed2210590f5db5d18e086b8cff6a95cee2e0",
+    "block": 11654576,
+    "transaction_index": 56,
+    "log_index": 119,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "21100",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "21100",
+      "actionHash": "0x5a734fb85d3cfff2588b743d2839f643a4a7aa317f35d87aec024809b308eae0",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x10984763d911a21d82b17e15954d0dff95408c49574aa70c0d2e36e4a999b8d2",
+    "block": 11654579,
+    "transaction_index": 49,
+    "log_index": 381,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0xafc7290c5217562266bcf28c06823e992d2aa1b1d5e84be8b1ea83f81cc59139",
+    "severity": "1",
+    "decoded_fields": {
+      "actionId": "0xafc7290c5217562266bcf28c06823e992d2aa1b1d5e84be8b1ea83f81cc59139",
+      "severity": "1"
+    }
+  },
+  {
+    "tx_hash": "0x10984763d911a21d82b17e15954d0dff95408c49574aa70c0d2e36e4a999b8d2",
+    "block": 11654579,
+    "transaction_index": 49,
+    "log_index": 382,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "4",
+      "newValue": "5"
+    }
+  },
+  {
+    "tx_hash": "0xe96e9be0e912e3e1e87cbd7f8d51373458d32967cf0ef03ece4131f248957203",
+    "block": 11654584,
+    "transaction_index": 83,
+    "log_index": 150,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "22001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "22001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xe96e9be0e912e3e1e87cbd7f8d51373458d32967cf0ef03ece4131f248957203",
+    "block": 11654584,
+    "transaction_index": 83,
+    "log_index": 151,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "22001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "22001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x5ec36da3d0cd28b729ad02dfb069e380d3aa30f5147d3108954bc691bb29e91b",
+    "block": 11654585,
+    "transaction_index": 57,
+    "log_index": 118,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "22001",
+    "action_id": "0xc924bf6586a2195d2564409340bef85c62787969965338a938aa32bab84e4d4c",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0xc924bf6586a2195d2564409340bef85c62787969965338a938aa32bab84e4d4c",
+      "proposalId": "22001",
+      "severity": "3",
+      "traces": [
+        "0x54524541535552595f4d4f564500000000000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0x9331266835b7a372c5f8c4dcf3b1dc43907768dab1e96d77598d006053b530e2",
+    "block": 11654589,
+    "transaction_index": 81,
+    "log_index": 191,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteCompleted",
+    "proposal_id": "",
+    "action_id": "0xc924bf6586a2195d2564409340bef85c62787969965338a938aa32bab84e4d4c",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0xc924bf6586a2195d2564409340bef85c62787969965338a938aa32bab84e4d4c",
+      "severity": "3",
+      "evidenceHash": "0xb2fadbe6b0bb1ef67e74b5aefe6ae3e98c1ebcaa09ebe0bb595196f7b418e69d"
+    }
+  },
+  {
+    "tx_hash": "0xf3591a0e76e85a179bff2bb02cbfc8cb8acc399bb6e97a179694b353927e74bd",
+    "block": 11654590,
+    "transaction_index": 80,
+    "log_index": 93,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0xc924bf6586a2195d2564409340bef85c62787969965338a938aa32bab84e4d4c",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0xc924bf6586a2195d2564409340bef85c62787969965338a938aa32bab84e4d4c",
+      "severity": "3"
+    }
+  },
+  {
+    "tx_hash": "0xf3591a0e76e85a179bff2bb02cbfc8cb8acc399bb6e97a179694b353927e74bd",
+    "block": 11654590,
+    "transaction_index": 80,
+    "log_index": 94,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "5",
+      "newValue": "6"
+    }
+  },
+  {
+    "tx_hash": "0x275a4ecd30e4f04874aab4c501b9cab28d7e4afac7029395741c79adcb91e7fd",
+    "block": 11654595,
+    "transaction_index": 87,
+    "log_index": 151,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "23001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "23001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x275a4ecd30e4f04874aab4c501b9cab28d7e4afac7029395741c79adcb91e7fd",
+    "block": 11654595,
+    "transaction_index": 87,
+    "log_index": 152,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "23001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "23001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x9f4470293fb9d801b15dc6640009744689b29b182f90cee781abc0e167cbafa2",
+    "block": 11654596,
+    "transaction_index": 68,
+    "log_index": 140,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "23001",
+    "action_id": "0x2cfbddcf8d39013924f5b3a7a7f01d269101a01ef388649fbae16814ff01b19f",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0x2cfbddcf8d39013924f5b3a7a7f01d269101a01ef388649fbae16814ff01b19f",
+      "proposalId": "23001",
+      "severity": "4",
+      "traces": [
+        "0x54454d505f4341504954414c0000000000000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0xa809ba523c1257e67af268a753fdfddc1e853746efef347a34a6ac0bd5fb0893",
+    "block": 11654599,
+    "transaction_index": 99,
+    "log_index": 206,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteCompleted",
+    "proposal_id": "",
+    "action_id": "0x2cfbddcf8d39013924f5b3a7a7f01d269101a01ef388649fbae16814ff01b19f",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0x2cfbddcf8d39013924f5b3a7a7f01d269101a01ef388649fbae16814ff01b19f",
+      "severity": "4",
+      "evidenceHash": "0x549a05a82c6e91b9473e36c0f33af83602ea4ccb311f9069d79378fb5ef02d08"
+    }
+  },
+  {
+    "tx_hash": "0x6c705306527cff4691265a2b63f08d27b021c8dd4900e756b0a6bc1db8b6f9ca",
+    "block": 11654601,
+    "transaction_index": 84,
+    "log_index": 137,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x2cfbddcf8d39013924f5b3a7a7f01d269101a01ef388649fbae16814ff01b19f",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0x2cfbddcf8d39013924f5b3a7a7f01d269101a01ef388649fbae16814ff01b19f",
+      "severity": "4"
+    }
+  },
+  {
+    "tx_hash": "0x6c705306527cff4691265a2b63f08d27b021c8dd4900e756b0a6bc1db8b6f9ca",
+    "block": 11654601,
+    "transaction_index": 84,
+    "log_index": 138,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "6",
+      "newValue": "7"
+    }
+  },
+  {
+    "tx_hash": "0x284b843989da7b049c42a384affac182d03d0dc8a3f42e6919f930e3ff7c94f5",
+    "block": 11654605,
+    "transaction_index": 54,
+    "log_index": 103,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "24001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "24001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x284b843989da7b049c42a384affac182d03d0dc8a3f42e6919f930e3ff7c94f5",
+    "block": 11654605,
+    "transaction_index": 54,
+    "log_index": 104,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "24001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "24001",
+      "actionHash": "0x1d1725a06a72fda0d429a3182f29fb674988574490ae347d326ca2a6d062ab23",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x374be49e38f4c9448f9a706f75ebc709bc1c6a8f6f32d2c4c6e7f1b1e7789272",
+    "block": 11654607,
+    "transaction_index": 71,
+    "log_index": 403,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "24001",
+    "action_id": "0x898ad76bf9694e6de957ef153887fbc0ce2fe4989449eb4e6dbd81df34e79b0c",
+    "severity": "5",
+    "decoded_fields": {
+      "actionId": "0x898ad76bf9694e6de957ef153887fbc0ce2fe4989449eb4e6dbd81df34e79b0c",
+      "proposalId": "24001",
+      "severity": "5",
+      "traces": [
+        "0x474f565f52554c455f4348414e47450000000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0x17024cb300ceea048e3f9fa32611820e55d6556c8ce112816e63956bf4bb6764",
+    "block": 11654610,
+    "transaction_index": 61,
+    "log_index": 140,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteCompleted",
+    "proposal_id": "",
+    "action_id": "0x898ad76bf9694e6de957ef153887fbc0ce2fe4989449eb4e6dbd81df34e79b0c",
+    "severity": "5",
+    "decoded_fields": {
+      "actionId": "0x898ad76bf9694e6de957ef153887fbc0ce2fe4989449eb4e6dbd81df34e79b0c",
+      "severity": "5",
+      "evidenceHash": "0xa65db9857ac823a9e97b7a5c9ff89d8f0a3451324633e582178c40f162a77510"
+    }
+  },
+  {
+    "tx_hash": "0xe254809d0c7afcdb2b7ba9a553802cf96fdafad33e86c51ee839b0bde47ff7ae",
+    "block": 11654611,
+    "transaction_index": 81,
+    "log_index": 113,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x898ad76bf9694e6de957ef153887fbc0ce2fe4989449eb4e6dbd81df34e79b0c",
+    "severity": "5",
+    "decoded_fields": {
+      "actionId": "0x898ad76bf9694e6de957ef153887fbc0ce2fe4989449eb4e6dbd81df34e79b0c",
+      "severity": "5"
+    }
+  },
+  {
+    "tx_hash": "0xe254809d0c7afcdb2b7ba9a553802cf96fdafad33e86c51ee839b0bde47ff7ae",
+    "block": 11654611,
+    "transaction_index": 81,
+    "log_index": 114,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "7",
+      "newValue": "8"
+    }
+  },
+  {
+    "tx_hash": "0xb6af94447772f6cc3cb6d4e4190741c632531a7d2aaacdd1ba1af589b924ac45",
+    "block": 11654615,
+    "transaction_index": 135,
+    "log_index": 417,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "25001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "25001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xb6af94447772f6cc3cb6d4e4190741c632531a7d2aaacdd1ba1af589b924ac45",
+    "block": 11654615,
+    "transaction_index": 135,
+    "log_index": 418,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "25001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "25001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x54c8530d41656ae1039c45b3dfc77cd22b00ff25f82aa81ac0e41c7c63c09895",
+    "block": 11654616,
+    "transaction_index": 98,
+    "log_index": 133,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "EvidenceResolutionChanged",
+    "proposal_id": "",
+    "action_id": "0x2d0154dde4dad66cf863ae7ac8210ef345dea07e4c4d7d52287edb48dafd1975",
+    "severity": "",
+    "decoded_fields": {
+      "actionId": "0x2d0154dde4dad66cf863ae7ac8210ef345dea07e4c4d7d52287edb48dafd1975",
+      "unresolved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x54c8530d41656ae1039c45b3dfc77cd22b00ff25f82aa81ac0e41c7c63c09895",
+    "block": 11654616,
+    "transaction_index": 98,
+    "log_index": 134,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "25001",
+    "action_id": "0x2d0154dde4dad66cf863ae7ac8210ef345dea07e4c4d7d52287edb48dafd1975",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x2d0154dde4dad66cf863ae7ac8210ef345dea07e4c4d7d52287edb48dafd1975",
+      "proposalId": "25001",
+      "severity": "2",
+      "traces": [
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0x9a1b441b7839788b70e750ced42cef148cc35f91c7678fdaaca083608455ecd0",
+    "block": 11654622,
+    "transaction_index": 83,
+    "log_index": 133,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "27001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "27001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x9a1b441b7839788b70e750ced42cef148cc35f91c7678fdaaca083608455ecd0",
+    "block": 11654622,
+    "transaction_index": 83,
+    "log_index": 134,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "27001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "27001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x1c925b3ed7c664c21e4d7aa1c5b92f87d81b20826d7e60f2277b3f6a3eaf1cec",
+    "block": 11654624,
+    "transaction_index": 92,
+    "log_index": 168,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "27001",
+    "action_id": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+      "proposalId": "27001",
+      "severity": "3",
+      "traces": [
+        "0x54524541535552595f4d4f564500000000000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0xb232d92d4058a621559433d3fcde7a5a7827d0799b0d60f3f25068ada2db08c8",
+    "block": 11654625,
+    "transaction_index": 76,
+    "log_index": 128,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteCompleted",
+    "proposal_id": "",
+    "action_id": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+      "severity": "3",
+      "evidenceHash": "0x8ddefdb9202705ed2dcbf29f032fc41c53949926e18df1c25dc2c53db500d70b"
+    }
+  },
+  {
+    "tx_hash": "0xf7c887ffff641d8daa64f877049449d3b7e889a4aaf9a928e520cfc3217d5c93",
+    "block": 11654628,
+    "transaction_index": 51,
+    "log_index": 440,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteReevaluated",
+    "proposal_id": "",
+    "action_id": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+      "oldSeverity": "3",
+      "newSeverity": "4",
+      "newTraces": [
+        "0x54454d505f4341504954414c0000000000000000000000000000000000000000",
+        "0x54524541535552595f4d4f564500000000000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0x24c99cc14e928bbe9ce95f7f4a12d696f86d84a3fd22d3b26990bd37dfb3a60c",
+    "block": 11654633,
+    "transaction_index": 68,
+    "log_index": 183,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteCompleted",
+    "proposal_id": "",
+    "action_id": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+      "severity": "4",
+      "evidenceHash": "0x1711f9c165d6ccc7b62f2d59c6c7f6ac504d564ef86fbbc66302b8efe95dc722"
+    }
+  },
+  {
+    "tx_hash": "0x5b8aae9d8d8cee1ceeee4554e3be400926fcee9c5012e9762cd3275926a0407c",
+    "block": 11654634,
+    "transaction_index": 59,
+    "log_index": 96,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0xf96a712bdf4e94dc4358b1ce5803be59bbe4cec5dfb7588f42f320734bbd8aba",
+      "severity": "4"
+    }
+  },
+  {
+    "tx_hash": "0x5b8aae9d8d8cee1ceeee4554e3be400926fcee9c5012e9762cd3275926a0407c",
+    "block": 11654634,
+    "transaction_index": 59,
+    "log_index": 97,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "8",
+      "newValue": "9"
+    }
+  },
+  {
+    "tx_hash": "0xb8ad5064b7176d36f935833189a33cc371ec023b062c9456fe095a1429a9b066",
+    "block": 11654639,
+    "transaction_index": 111,
+    "log_index": 257,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "28001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "28001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xb8ad5064b7176d36f935833189a33cc371ec023b062c9456fe095a1429a9b066",
+    "block": 11654639,
+    "transaction_index": 111,
+    "log_index": 258,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "28001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "28001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xc6c0d41c3bda3a6c9756bc53194d942344a7465ec107f8b44f128a421a2f1628",
+    "block": 11654640,
+    "transaction_index": 88,
+    "log_index": 184,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "28001",
+    "action_id": "0xb095305250d1a83f087a985c202a07e214f6d9189d69513ca3ec8293009649c7",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0xb095305250d1a83f087a985c202a07e214f6d9189d69513ca3ec8293009649c7",
+      "proposalId": "28001",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x399049db3782909e25130d09be0c1d611d177e1a749849209745667b88b842fc",
+    "block": 11654642,
+    "transaction_index": 119,
+    "log_index": 328,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "28001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "28001",
+      "approved": "false"
+    }
+  },
+  {
+    "tx_hash": "0x399049db3782909e25130d09be0c1d611d177e1a749849209745667b88b842fc",
+    "block": 11654642,
+    "transaction_index": 119,
+    "log_index": 329,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "28001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "28001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "false"
+    }
+  },
+  {
+    "tx_hash": "0x2f3f58e29b571f86466c7906564575422c6174f2aabf47ccc697c099282839ed",
+    "block": 11654648,
+    "transaction_index": 77,
+    "log_index": 342,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "29001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "29001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x2f3f58e29b571f86466c7906564575422c6174f2aabf47ccc697c099282839ed",
+    "block": 11654648,
+    "transaction_index": 77,
+    "log_index": 343,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "29001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "29001",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x3a12d30335b18709a6f12022d622e8dce73f60826a87408975bc1d68faf72313",
+    "block": 11654649,
+    "transaction_index": 67,
+    "log_index": 119,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "29001",
+    "action_id": "0xfea67c4d66382b58dd946518ec3bc2928f0fe510b7eac0d96599191f54715674",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0xfea67c4d66382b58dd946518ec3bc2928f0fe510b7eac0d96599191f54715674",
+      "proposalId": "29001",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0xeeaecc935d6b96e564f8f7c21b154327f011082b90f58608e996589befc8d732",
+    "block": 11654656,
+    "transaction_index": 69,
+    "log_index": 421,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "30001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "30001",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xeeaecc935d6b96e564f8f7c21b154327f011082b90f58608e996589befc8d732",
+    "block": 11654656,
+    "transaction_index": 69,
+    "log_index": 422,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "30001",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "30001",
+      "actionHash": "0xbcf4e230cf4558f824fd57aa10eef445804a6de56c90d9273429bb835dfba322",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x46b3e97c6a2529e009dfad58f3c575efb3a69895d36d48414084d2a837315ee1",
+    "block": 11654657,
+    "transaction_index": 74,
+    "log_index": 446,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "30001",
+    "action_id": "0x16728c415b85928e844d24a603d07634b7db89ea76508b764a857c3dbd2e358e",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x16728c415b85928e844d24a603d07634b7db89ea76508b764a857c3dbd2e358e",
+      "proposalId": "30001",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x9f5a42b8de468fcf17d0c34ce1a25606bc4cf401d861d851e30a05cceea34a89",
+    "block": 11654659,
+    "transaction_index": 77,
+    "log_index": 161,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "9",
+      "newValue": "10"
+    }
+  },
+  {
+    "tx_hash": "0xcced48f41131670a419d8760a6c1bfc7b92ddcfe99fc33208ddbf8eff4ac7b51",
+    "block": 11654660,
+    "transaction_index": 79,
+    "log_index": 97,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "10",
+      "newValue": "11"
+    }
+  },
+  {
+    "tx_hash": "0x011eb3ca1a532990f519f5778efe19ca772c31102a392035ccec89853155162f",
+    "block": 11654662,
+    "transaction_index": 101,
+    "log_index": 239,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "11",
+      "newValue": "12"
+    }
+  },
+  {
+    "tx_hash": "0x0235ffd569ca19465383de98af498984cfebd173e77e88047de8003eaee64e5e",
+    "block": 11654727,
+    "transaction_index": 52,
+    "log_index": 122,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "31002",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31002",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x0235ffd569ca19465383de98af498984cfebd173e77e88047de8003eaee64e5e",
+    "block": 11654727,
+    "transaction_index": 52,
+    "log_index": 123,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "31002",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31002",
+      "actionHash": "0x22bd35210489a6caf7034ebe5e2402db72673776fac43e2ba2085287c84de87d",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xfaadf82c3248201b5353fe933a3312c37aefb9c60e606187359f935304635e14",
+    "block": 11654729,
+    "transaction_index": 67,
+    "log_index": 141,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "31002",
+    "action_id": "0x80ef3946ee21efa4e7a91619fcf076a304468c23d31e59909dedc7dc897999cb",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x80ef3946ee21efa4e7a91619fcf076a304468c23d31e59909dedc7dc897999cb",
+      "proposalId": "31002",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x51905212da7d7c12d0ae48fb3793256ee341fab8638f8f4db38719b8da200e98",
+    "block": 11654730,
+    "transaction_index": 51,
+    "log_index": 153,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x80ef3946ee21efa4e7a91619fcf076a304468c23d31e59909dedc7dc897999cb",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0x80ef3946ee21efa4e7a91619fcf076a304468c23d31e59909dedc7dc897999cb",
+      "severity": "2"
+    }
+  },
+  {
+    "tx_hash": "0x51905212da7d7c12d0ae48fb3793256ee341fab8638f8f4db38719b8da200e98",
+    "block": 11654730,
+    "transaction_index": 51,
+    "log_index": 154,
+    "contract": "TestTarget",
+    "contract_address": "0xe8c360ac2fdccc63bb13a5e057b380ad15292231",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "0",
+      "newValue": "1"
+    }
+  },
+  {
+    "tx_hash": "0xa2ea21c43d858742e11528bc871ade215a2773d1128e555d7c8c98734c30cea4",
+    "block": 11654735,
+    "transaction_index": 78,
+    "log_index": 312,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "31003",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31003",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xa2ea21c43d858742e11528bc871ade215a2773d1128e555d7c8c98734c30cea4",
+    "block": 11654735,
+    "transaction_index": 78,
+    "log_index": 313,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "31003",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31003",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x2bde72258e42210d0155a01ce45dc990e99bd09b658a9b2af028c9270341a1d9",
+    "block": 11654742,
+    "transaction_index": 49,
+    "log_index": 131,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "31003",
+    "action_id": "0xeea57cf58ec2ad48db6e041310b8e579885af1cd5fbf2fe649ac75c3ed3f6c02",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0xeea57cf58ec2ad48db6e041310b8e579885af1cd5fbf2fe649ac75c3ed3f6c02",
+      "proposalId": "31003",
+      "severity": "2",
+      "traces": []
+    }
+  },
+  {
+    "tx_hash": "0x11ff5d6728bc96ed4f445a2ec4026209295930faed21654663ccca3d26a850f0",
+    "block": 11654743,
+    "transaction_index": 98,
+    "log_index": 216,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0xeea57cf58ec2ad48db6e041310b8e579885af1cd5fbf2fe649ac75c3ed3f6c02",
+    "severity": "2",
+    "decoded_fields": {
+      "actionId": "0xeea57cf58ec2ad48db6e041310b8e579885af1cd5fbf2fe649ac75c3ed3f6c02",
+      "severity": "2"
+    }
+  },
+  {
+    "tx_hash": "0x11ff5d6728bc96ed4f445a2ec4026209295930faed21654663ccca3d26a850f0",
+    "block": 11654743,
+    "transaction_index": 98,
+    "log_index": 217,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "12",
+      "newValue": "13"
+    }
+  },
+  {
+    "tx_hash": "0xbf1e12e75708cceca0b60db9c4eddd9e41e4833ab1b1f27aa870dd526927ed3c",
+    "block": 11654749,
+    "transaction_index": 62,
+    "log_index": 166,
+    "contract": "AllUnknownSieveVotingHarness",
+    "contract_address": "0xff59c9e55706b5d1688b4b063e287ae231654d2f",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "31005",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31005",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xbf1e12e75708cceca0b60db9c4eddd9e41e4833ab1b1f27aa870dd526927ed3c",
+    "block": 11654749,
+    "transaction_index": 62,
+    "log_index": 167,
+    "contract": "AllUnknownSieveVotingHarness",
+    "contract_address": "0xff59c9e55706b5d1688b4b063e287ae231654d2f",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "31005",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31005",
+      "actionHash": "0xbbfae00d7983ae45a022b13fe45815db200bd937b5dded43a9b39acfe0dd4c8b",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xa6d96af7c57d478ed0eb3670f95872f481d2216e1202135722d2129e51452c64",
+    "block": 11654750,
+    "transaction_index": 51,
+    "log_index": 82,
+    "contract": "AllUnknownSieveVotingHarness",
+    "contract_address": "0xff59c9e55706b5d1688b4b063e287ae231654d2f",
+    "event": "EvidenceResolutionChanged",
+    "proposal_id": "",
+    "action_id": "0xabbca4867775540674785df3de4ce7c86d5bec30fca47c23c0b30fa18ec77ba2",
+    "severity": "",
+    "decoded_fields": {
+      "actionId": "0xabbca4867775540674785df3de4ce7c86d5bec30fca47c23c0b30fa18ec77ba2",
+      "unresolved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xa6d96af7c57d478ed0eb3670f95872f481d2216e1202135722d2129e51452c64",
+    "block": 11654750,
+    "transaction_index": 51,
+    "log_index": 83,
+    "contract": "AllUnknownSieveVotingHarness",
+    "contract_address": "0xff59c9e55706b5d1688b4b063e287ae231654d2f",
+    "event": "RouteAssigned",
+    "proposal_id": "31005",
+    "action_id": "0xabbca4867775540674785df3de4ce7c86d5bec30fca47c23c0b30fa18ec77ba2",
+    "severity": "0",
+    "decoded_fields": {
+      "actionId": "0xabbca4867775540674785df3de4ce7c86d5bec30fca47c23c0b30fa18ec77ba2",
+      "proposalId": "31005",
+      "severity": "0",
+      "traces": [
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0xff4d71fe8cd2d5e81c150cc5a34cfac7a7ce8c1efe64aeb4401f221dbdbbf89c",
+    "block": 11654756,
+    "transaction_index": 53,
+    "log_index": 338,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "31006",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31006",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xff4d71fe8cd2d5e81c150cc5a34cfac7a7ce8c1efe64aeb4401f221dbdbbf89c",
+    "block": 11654756,
+    "transaction_index": 53,
+    "log_index": 339,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "31006",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31006",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xdd1f9233c28f2d81ccaf6b51fff76e4ec820848f341f1c7a1113c5f236663c08",
+    "block": 11654757,
+    "transaction_index": 56,
+    "log_index": 86,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "EvidenceResolutionChanged",
+    "proposal_id": "",
+    "action_id": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+    "severity": "",
+    "decoded_fields": {
+      "actionId": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+      "unresolved": "true"
+    }
+  },
+  {
+    "tx_hash": "0xdd1f9233c28f2d81ccaf6b51fff76e4ec820848f341f1c7a1113c5f236663c08",
+    "block": 11654757,
+    "transaction_index": 56,
+    "log_index": 87,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "31006",
+    "action_id": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+      "proposalId": "31006",
+      "severity": "4",
+      "traces": [
+        "0x54454d505f4341504954414c0000000000000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0x305266b33f545f67a14a47429eefe11eeca8e2d268c9a91f94bd128071d552ca",
+    "block": 11654763,
+    "transaction_index": 82,
+    "log_index": 584,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "EvidenceResolutionChanged",
+    "proposal_id": "",
+    "action_id": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+    "severity": "",
+    "decoded_fields": {
+      "actionId": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+      "unresolved": "false"
+    }
+  },
+  {
+    "tx_hash": "0xd4b10de8535b850542415dfabfc910e4a44a2671ceb9ee48df1436689676aa80",
+    "block": 11654764,
+    "transaction_index": 58,
+    "log_index": 132,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteCompleted",
+    "proposal_id": "",
+    "action_id": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+      "severity": "4",
+      "evidenceHash": "0x002636c01d6e8036aefba34b5dc53ef519b500bc2b4859ecf21d54b8ef6ce843"
+    }
+  },
+  {
+    "tx_hash": "0xe32d04bd4db0798a3224061156a0f3e58b0f7965b0db1af5cae8eb19c3c8de9d",
+    "block": 11654765,
+    "transaction_index": 71,
+    "log_index": 219,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+    "severity": "4",
+    "decoded_fields": {
+      "actionId": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+      "severity": "4"
+    }
+  },
+  {
+    "tx_hash": "0xe32d04bd4db0798a3224061156a0f3e58b0f7965b0db1af5cae8eb19c3c8de9d",
+    "block": 11654765,
+    "transaction_index": 71,
+    "log_index": 220,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "13",
+      "newValue": "14"
+    }
+  },
+  {
+    "tx_hash": "0x7176612c6ed6683720e917ae5698ac6e89c16f93f681761666d11a74fb7160e3",
+    "block": 11654771,
+    "transaction_index": 82,
+    "log_index": 161,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ProposalApprovalChanged",
+    "proposal_id": "31007",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31007",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x7176612c6ed6683720e917ae5698ac6e89c16f93f681761666d11a74fb7160e3",
+    "block": 11654771,
+    "transaction_index": 82,
+    "log_index": 162,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "ApprovedActionCommitted",
+    "proposal_id": "31007",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "proposalId": "31007",
+      "actionHash": "0x3bcafee0c49f80667365e8626869bd79bce194fedff48a868715fe83ba7291cf",
+      "approved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x1e16d814423c19c93eb65ac58ca614e9764f9e6f589e9936e2b3ac96453a1d1c",
+    "block": 11654772,
+    "transaction_index": 54,
+    "log_index": 138,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "EvidenceResolutionChanged",
+    "proposal_id": "",
+    "action_id": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+    "severity": "",
+    "decoded_fields": {
+      "actionId": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+      "unresolved": "true"
+    }
+  },
+  {
+    "tx_hash": "0x1e16d814423c19c93eb65ac58ca614e9764f9e6f589e9936e2b3ac96453a1d1c",
+    "block": 11654772,
+    "transaction_index": 54,
+    "log_index": 139,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteAssigned",
+    "proposal_id": "31007",
+    "action_id": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+      "proposalId": "31007",
+      "severity": "3",
+      "traces": [
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x554e4b4e4f574e5f45564944454e434500000000000000000000000000000000",
+        "0x54524541535552595f4d4f564500000000000000000000000000000000000000"
+      ]
+    }
+  },
+  {
+    "tx_hash": "0x8c32762c07ea327660f60582908b9d767e2a17cec7f04d221986cb744560a2b9",
+    "block": 11654777,
+    "transaction_index": 44,
+    "log_index": 112,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "EvidenceResolutionChanged",
+    "proposal_id": "",
+    "action_id": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+    "severity": "",
+    "decoded_fields": {
+      "actionId": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+      "unresolved": "false"
+    }
+  },
+  {
+    "tx_hash": "0x225280d887ceffe46ba45541f460b6bd6f9d0fd171b663567c4c5a96c45be3e7",
+    "block": 11654779,
+    "transaction_index": 68,
+    "log_index": 134,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteCompleted",
+    "proposal_id": "",
+    "action_id": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+      "severity": "3",
+      "evidenceHash": "0x4ac1f86d0ab21c6a0f24b1e8b9951e75abf49e40a141d108da6cd05e1aa0ac44"
+    }
+  },
+  {
+    "tx_hash": "0x40fd4038cbc3ffd427de8b4c3baba9b7ed7192bfc662aac0be389fed767071cf",
+    "block": 11654780,
+    "transaction_index": 54,
+    "log_index": 160,
+    "contract": "SieveVoting",
+    "contract_address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+    "event": "RouteConsumed",
+    "proposal_id": "",
+    "action_id": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+    "severity": "3",
+    "decoded_fields": {
+      "actionId": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+      "severity": "3"
+    }
+  },
+  {
+    "tx_hash": "0x40fd4038cbc3ffd427de8b4c3baba9b7ed7192bfc662aac0be389fed767071cf",
+    "block": 11654780,
+    "transaction_index": 54,
+    "log_index": 161,
+    "contract": "TestTarget",
+    "contract_address": "0xf3df3a3544a90eaca35f93785c06b8489d5cdc65",
+    "event": "CounterIncremented",
+    "proposal_id": "",
+    "action_id": "",
+    "severity": "",
+    "decoded_fields": {
+      "oldValue": "14",
+      "newValue": "15"
+    }
+  }
+]

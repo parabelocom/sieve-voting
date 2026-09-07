@@ -1,0 +1,31 @@
+{
+  "name": "sieve-voting-sepolia-experiment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible test infrastructure for experimental, unaudited Solidity integration sketches.",
+  "scripts": {
+    "clean": "hardhat clean",
+    "compile": "hardhat compile",
+    "test:evm": "hardhat test",
+    "test:python": "python3 -m unittest discover -s test/python -v",
+    "test": "npm run test:python && npm run test:evm"
+  },
+  "devDependencies": {
+    "@gnosis-guild/zodiac-core": "4.3.0",
+    "@nomicfoundation/hardhat-ethers": "4.0.15",
+    "@nomicfoundation/hardhat-ethers-chai-matchers": "3.0.11",
+    "@nomicfoundation/hardhat-mocha": "3.0.21",
+    "@nomicfoundation/hardhat-network-helpers": "3.0.11",
+    "@safe-global/safe-contracts": "1.4.1-2",
+    "chai": "6.2.2",
+    "ethers": "6.17.0",
+    "hardhat": "3.15.0",
+    "mocha": "11.7.5"
+  },
+  "overrides": {
+    "diff": "8.0.3",
+    "serialize-javascript": "7.0.5",
+    "ws": "8.21.3"
+  }
+}

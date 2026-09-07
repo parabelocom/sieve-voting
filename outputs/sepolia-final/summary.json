@@ -1,0 +1,26 @@
+{
+  "transactions_total": 185,
+  "successful_transactions": 166,
+  "deliberately_reverted_transactions": 19,
+  "recovered_unjournaled_transactions": 8,
+  "scenarios": 23,
+  "pass": 23,
+  "fail": 0,
+  "events_decoded": 120,
+  "independent_refetch_pass": true,
+  "deployed_code_nonempty": true,
+  "baseline": {
+    "baseline_execution": {
+      "min": 50611,
+      "median": 50611,
+      "max": 50611
+    },
+    "sieve_standard_execution": {
+      "min": 127480,
+      "median": 127480,
+      "max": 127480
+    },
+    "delta_gas": 76869,
+    "delta_percent": 151.88200193633793
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "H1_STANDARD_R1",
+    "expected": "unapproved reverts; approved STANDARD succeeds",
+    "observed": "status=0 then status=1 and counter incremented",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "STANDARD_R2",
+    "expected": "STANDARD success",
+    "observed": "STANDARD consumed and target incremented",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "STANDARD_R3",
+    "expected": "STANDARD success",
+    "observed": "STANDARD consumed and target incremented",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "STANDARD_R4",
+    "expected": "STANDARD success",
+    "observed": "STANDARD consumed and target incremented",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "FAST",
+    "expected": "allowlisted selector routes FAST",
+    "observed": "FAST consumed and target incremented",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "TREASURY_R1",
+    "expected": "TREASURY requires elapsed delay and completion",
+    "observed": "premature/incomplete rejected; completed execution succeeded",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "SECURITY_R1",
+    "expected": "SECURITY requires delay and completion",
+    "observed": "TEMP_CAPITAL trace; rejected then succeeded after completion",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "CONSTITUTIONAL",
+    "expected": "governor target routes CONSTITUTIONAL",
+    "observed": "GOV_RULE_CHANGE and enforced completion",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "H2_UNKNOWN",
+    "expected": "unresolved evidence remains explicit and non-authorizing",
+    "observed": "known STANDARD preserved, unresolved=true, status=0",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "H7_ACTION_IDENTITY",
+    "expected": "actionId(A) != actionId(B)",
+    "observed": "0xe4cd8c6d1b838902c5bdec3d5b4834386ad96814097773df84bb85645a76ffd0 != 0xfbb9da5f379fbe2d76e1d299a09a0f4bdea838d61e9aa509be2b21ecc6a38459",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "H8_H9_H10_ESCALATION",
+    "expected": "TREASURY escalates to SECURITY; no decrease; traces persist; reset",
+    "observed": "old=3, new=4, uniqueTraces=true",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "H11_REVOCATION",
+    "expected": "revocation blocks execution",
+    "observed": "status=0 and consumed=false",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "H5_UNAUTHORIZED_CONTROLLER",
+    "expected": "unauthorized controller rejected",
+    "observed": "mined status=0 receipt; consumed=false",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "H6_UNAUTHORIZED_MUTATION",
+    "expected": "unauthorized delay mutation reverts",
+    "observed": "mined status=0; STANDARD delay unchanged",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "H12_ATOMIC_ROLLBACK_R1",
+    "expected": "failed avatar execution rolls back consumption",
+    "observed": "status=0, consumed=false, target unchanged",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "BASELINE_R1",
+    "expected": "baseline module executes identical call",
+    "observed": "Safe execution succeeded",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "BASELINE_R2",
+    "expected": "baseline module executes identical call",
+    "observed": "Safe execution succeeded",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "BASELINE_R3",
+    "expected": "baseline module executes identical call",
+    "observed": "Safe execution succeeded",
+    "status": "PASS",
+    "qualification": ""
+  },
+  {
+    "id": "T2_FAST_TARGET_SCOPE",
+    "expected": "target B + allowlisted-on-A selector is not FAST",
+    "observed": "severity=STANDARD; targetB=1",
+    "status": "PASS",
+    "evidence": {
+      "action_id": "0x80ef3946ee21efa4e7a91619fcf076a304468c23d31e59909dedc7dc897999cb"
+    }
+  },
+  {
+    "id": "T3_EXACT_PAYLOAD_BINDING",
+    "expected": "target/value/calldata/operation mutations each revert",
+    "observed": "four mined status=0 PayloadNotApproved controls; exact payload succeeds",
+    "status": "PASS",
+    "evidence": {
+      "action_id": "0xeea57cf58ec2ad48db6e041310b8e579885af1cd5fbf2fe649ac75c3ed3f6c02",
+      "revert_tx": [
+        "0x7f348da3ae9b127c41b31fd89c41e6311f6d59e1eedd5d6bd4ffe78e87ed1d4e",
+        "0xaf8934184203235d9a8ae98b15d5796ec0ea68dbfcdf0c1b06e0f85c901b1336",
+        "0xc2604de9bce3694dcef8e25c2845911a339c0cc95e803cf48fbbfde66d0b0d0e",
+        "0x410da1fe540d8cd11384b4d7e197c568a33c8dde6182cb1f8bae9651b8d49443"
+      ]
+    }
+  },
+  {
+    "id": "T5_ALL_UNKNOWN",
+    "expected": "all UNKNOWN => UNKNOWN, unresolved and not satisfied",
+    "observed": "severity=UNKNOWN; unresolved=true; satisfied=false",
+    "status": "PASS",
+    "evidence": {
+      "action_id": "0xabbca4867775540674785df3de4ce7c86d5bec30fca47c23c0b30fa18ec77ba2",
+      "revert_tx": "0xfc7e9c76220131eb7605a3a124f4e721267dccca67ef85bce6a15a553416bece"
+    }
+  },
+  {
+    "id": "T6_SECURITY_PLUS_UNKNOWN",
+    "expected": "SECURITY remains known while UNKNOWN evidence blocks execution; resolution permits completion",
+    "observed": "before=SECURITY+UNKNOWN; after=SECURITY, unresolved=false, consumed=true",
+    "status": "PASS",
+    "evidence": {
+      "action_id": "0x6804ac16ac763898855005fcc9fa04aa29e3141271a6de80e287c443fedfc27f",
+      "unresolved_revert_tx": "0x47288647d72ead41ba1dfae826bbe27c928edfd6363a8fb44a47c2156acb2c1d"
+    }
+  },
+  {
+    "id": "T7_TREASURY_PLUS_UNKNOWN",
+    "expected": "TREASURY remains known while UNKNOWN evidence blocks execution; resolution permits completion",
+    "observed": "before=TREASURY+UNKNOWN; after=TREASURY, unresolved=false, consumed=true",
+    "status": "PASS",
+    "evidence": {
+      "action_id": "0x51465a4f6d87050d8fd9bc35192fc4ca6cbd210294aead3741fe353280efe8a8",
+      "unresolved_revert_tx": "0x33497b1d2e24efd3ecdf887de37abd9febe3751124047b1a016192c8ef587c40"
+    }
+  }
+]

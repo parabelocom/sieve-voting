@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+.hardhat-artifacts/
+.hardhat-cache/
+__pycache__/
+**/__pycache__/
+.venv/
+.env.sepolia
+.env
+.env.*
+outputs/sepolia/wallet.json
+.secrets/

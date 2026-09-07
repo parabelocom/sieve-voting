@@ -1,0 +1,55 @@
+{
+  "explorer_url": "https://sepolia.etherscan.io/tx/0x0ba1047936731e85e7a38ca33877baec727529ea2e7b5cfad5a05b2d4b9d9b82",
+  "rpc": {
+    "jsonrpc": "2.0",
+    "id": 11,
+    "result": {
+      "blockHash": "0xd455e77280547145ae44cd4c07cefa41dab2c17eddf6edb5a395c26438f9bde2",
+      "blockNumber": "0xb1d5ab",
+      "contractAddress": null,
+      "cumulativeGasUsed": "0xca3a4a",
+      "effectiveGasPrice": "0x3d826e90",
+      "from": "0x2b0efc6a240ead4a6fb5a210bf381e7a63c9a7bd",
+      "gasUsed": "0x1319c",
+      "logs": [
+        {
+          "address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+          "topics": [
+            "0x5bfe4871c6eee6c719d7afeeafc011e56fbfcb850dc469336c8ea1109e05d613",
+            "0x000000000000000000000000000000000000000000000000000000000000526c"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "blockNumber": "0xb1d5ab",
+          "transactionHash": "0x0ba1047936731e85e7a38ca33877baec727529ea2e7b5cfad5a05b2d4b9d9b82",
+          "transactionIndex": "0x6d",
+          "blockHash": "0xd455e77280547145ae44cd4c07cefa41dab2c17eddf6edb5a395c26438f9bde2",
+          "blockTimestamp": "0x6a9ec15c",
+          "logIndex": "0xfe",
+          "removed": false
+        },
+        {
+          "address": "0xd867ce1cb44d188d6afc9383d78f5cbc96b723b1",
+          "topics": [
+            "0x2a28d611bde47e09c5b765e5b1fbec441a5d512f39bf8f60b3adf5875ed98691",
+            "0x000000000000000000000000000000000000000000000000000000000000526c",
+            "0x5a734fb85d3cfff2588b743d2839f643a4a7aa317f35d87aec024809b308eae0"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+          "blockNumber": "0xb1d5ab",
+          "transactionHash": "0x0ba1047936731e85e7a38ca33877baec727529ea2e7b5cfad5a05b2d4b9d9b82",
+          "transactionIndex": "0x6d",
+          "blockHash": "0xd455e77280547145ae44cd4c07cefa41dab2c17eddf6edb5a395c26438f9bde2",
+          "blockTimestamp": "0x6a9ec15c",
+          "logIndex": "0xff",
+          "removed": false
+        }
+      ],
+      "logsBloom": "0x00001000000000000008000000000000000000000000000000000000000002000000000000000000000000000000000100080000000000000000000000000000000000000000000000040000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000000200000000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000800000020000000000000000000000200000000000000000000000000000000000000000000000000000000000080000000002000000000000000000000000000000000000000000000000800",
+      "status": "0x1",
+      "to": "0x5384b3b01e776eac144c566968368cb7452e46b4",
+      "transactionHash": "0x0ba1047936731e85e7a38ca33877baec727529ea2e7b5cfad5a05b2d4b9d9b82",
+      "transactionIndex": "0x6d",
+      "type": "0x2"
+    }
+  }
+}
